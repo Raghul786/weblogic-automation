@@ -1,0 +1,36 @@
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl.backup
+crash.log
+*.tfvars
+!terraform.tfvars.example
+
+# Ansible
+*.retry
+vault.yml
+vault_password_file
+
+# Credentials and private keys
+*.pem
+*.ppk
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+.aws/
+
+# WebLogic
+servers/
+logs/
+*.log
+*.out
+
+# Editors and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
